@@ -1,0 +1,14 @@
+{
+  "name": "halftone-comic-animation-skill",
+  "description": "Free halftone and pop-art comic animation skill for Claude Code, Codex and Cursor. Ben-Day dots, speed lines and sound words, rendered as MP4 on your computer.",
+  "owner": {
+    "name": "ReelStyles"
+  },
+  "plugins": [
+    {
+      "name": "halftone-comic-animation-skill",
+      "source": "./",
+      "description": "Free halftone and pop-art comic animation skill for Claude Code, Codex and Cursor. Ben-Day dots, speed lines and sound words, rendered as MP4 on your computer."
+    }
+  ]
+}

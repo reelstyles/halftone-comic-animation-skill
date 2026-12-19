@@ -1,0 +1,13 @@
+{
+  "name": "halftone-comic-animation-skill",
+  "version": "2026.12.19",
+  "description": "Free halftone and pop-art comic animation skill for Claude Code, Codex and Cursor. Ben-Day dots, speed lines and sound words, rendered as MP4 on your computer.",
+  "author": {
+    "name": "ReelStyles",
+    "url": "https://reelstyles.com"
+  },
+  "homepage": "https://reelstyles.com",
+  "repository": "https://github.com/reelstyles/halftone-comic-animation-skill",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}
