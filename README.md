@@ -4,7 +4,9 @@ Make a halftone style animated video with code. You give Claude Code, Codex or C
 
 [<img src="previews/comic-panels.gif" alt="Halftone comic animation skill" width="640">](https://reelstyles.com/style/comic-panels?utm_source=halftone-comic-animation-skill)
 
-The clip above was made with this kit. It is free, MIT licensed and needs no API key or video model. You can use it in paid work.
+The clip above was made with this kit. [Watch the full example film with sound](https://reelstyles.com/style/comic-panels?utm_source=halftone-comic-animation-skill).
+
+This kit is free, MIT licensed and needs no API key or video model. You can use it in paid work.
 
 ## Install
 
